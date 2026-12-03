@@ -1,0 +1,6 @@
+<html><body>
+<div><label><input type="checkbox" id="a"> 卡</label></div>
+<div><span>カトラリー（お箸・スプーンなど）をリクエスト</span><button role="switch" aria-checked="false" onclick="this.setAttribute('aria-checked', this.getAttribute('aria-checked')==='true'?'false':'true')">x</button></div>
+<div id="late"></div>
+<script>setTimeout(()=>{document.getElementById('late').innerHTML='<label><input type="checkbox" id="b"> Request utensils</label>'},800)</script>
+</body></html>

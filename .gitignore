@@ -1,0 +1,17 @@
+# OS / editor
+.DS_Store
+._*
+Thumbs.db
+Desktop.ini
+
+# Chrome packaged artifacts and keys
+*.crx
+*.pem
+Cached Theme.pak
+
+# Packing leftovers
+*.tgz
+*.sums
+
+# Dependencies (none required today)
+node_modules/

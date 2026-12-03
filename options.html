@@ -1,0 +1,42 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Uber Eats 小插件</title>
+<style>
+body{font:15px "UberMove",-apple-system,sans-serif;margin:0;padding:0 0 40px;color:#000;background:#fff}
+header{background:#000;color:#fff;padding:22px 24px;margin-bottom:24px}
+header h2{max-width:432px;margin:0 auto;font-size:22px}header h2 span{color:#06c167}
+.wrap{max-width:432px;margin:0 auto;padding:0 24px}
+label{display:block;margin:18px 0 6px;font-weight:600}
+input[type=text],input[type=password],input[type=number]{width:100%;padding:12px;box-sizing:border-box;border:none;background:#f3f3f3;border-radius:8px;font-size:15px;outline:2px solid transparent}
+input:focus{outline-color:#06c167}
+input[type=checkbox]{accent-color:#06c167;width:18px;height:18px;vertical-align:-3px;margin-right:6px}
+button{margin-top:24px;padding:12px 28px;background:#06c167;color:#fff;border:none;border-radius:999px;font-weight:700;font-size:15px;cursor:pointer}
+button:hover{background:#05a357}
+#msg{margin-left:12px;color:#06c167;font-weight:600}.sub{color:#6b6b6b;font-size:13px;margin-top:4px}
+h3{margin:36px 0 4px;font-size:17px}
+.blocked-row{display:flex;align-items:center;gap:10px;padding:10px 0;border-bottom:1px solid #eee}
+.blocked-row a{flex:1;color:#000;text-decoration:none;font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.blocked-row a:hover{color:#06c167}
+.blocked-row button{margin:0;padding:6px 14px;font-size:13px;flex-shrink:0}
+#unblockAll{margin-top:16px;background:#eee;color:#000}
+#unblockAll:hover{background:#ddd}
+#unblockAll:disabled{opacity:.4;cursor:default}
+#blockedEmpty{color:#6b6b6b;font-size:13px;margin-top:12px}
+</style></head>
+<body>
+<header><h2><a id="ue" href="https://www.ubereats.com/jp" target="_blank" rel="noopener" style="color:inherit;text-decoration:none">Uber <span>Eats</span></a> 小插件</h2></header><div class="wrap">
+<label><input type="checkbox" id="filterOn"> 隐藏没有谷歌评分的店</label>
+<label for="gKey">Google Places API 密钥</label><input type="password" id="gKey" autocomplete="off">
+<label for="minRating">最低谷歌评分</label><input type="number" id="minRating" min="0" max="5" step="0.1">
+<div class="sub">0 = 只隐藏没评分的</div>
+<label for="region">搜索地区</label><input type="text" id="region">
+<label for="monthlyCap">每月最多查询次数（0 = 不限制）</label><input type="number" id="monthlyCap" min="0" step="50">
+<div class="sub">本月已用 <span id="used">0</span> 次</div>
+<div class="sub" id="dailyQuota" style="display:none;color:#c0392b"></div>
+<button id="save">保存</button><span id="msg"></span>
+
+<h3>不喜欢的店（已隐藏）</h3>
+<label><input type="checkbox" id="showBlocked"> 显示被隐藏的店（半透明）</label>
+<div class="sub">在列表页店卡右上角点 ✕，以后就不再显示。这里可以恢复。</div>
+<div id="blockedList"></div>
+<div id="blockedEmpty">还没有隐藏的店</div>
+<button type="button" id="unblockAll" disabled>全部恢复</button>
+</div><script src="options.js"></script></body></html>

@@ -1,0 +1,57 @@
+{
+  "manifest_version": 3,
+  "name": "Uber Eats 小插件",
+  "version": "1.3.9",
+  "description": "Uber Eats：自动勾选カトラリー、关掉优惠弹窗、隐藏没有谷歌评分的店、隐藏不喜欢的店",
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.ubereats.com/*",
+        "https://ubereats.com/*"
+      ],
+      "js": [
+        "rating-filter.js"
+      ],
+      "css": [
+        "rating-filter.css"
+      ],
+      "run_at": "document_start"
+    },
+    {
+      "matches": [
+        "https://www.ubereats.com/*",
+        "https://ubereats.com/*"
+      ],
+      "js": [
+        "content.js",
+        "popup-killer.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "permissions": [
+    "storage"
+  ],
+  "host_permissions": [
+    "https://places.googleapis.com/*"
+  ],
+  "options_page": "options.html",
+  "action": {
+    "default_title": "Uber Eats 小插件",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}
