@@ -3,6 +3,10 @@
 在 Uber Eats 结账时自动勾选餐具，关掉优惠弹窗，也可以按谷歌评分或手动隐藏店铺。当前版本 1.3.9。
 帮你排除幽灵外卖店，低评分店铺，和自己不喜欢的店铺
 
+![设置页 / Options page](docs/screenshots/options.png)
+
+*设置页：评分过滤、最低评分、搜索地区、已隐藏的店。 / Options page: rating filter, minimum rating, search region, and hidden stores.*
+
 [中文](#中文) · [English](#english)
 
 ## 中文
