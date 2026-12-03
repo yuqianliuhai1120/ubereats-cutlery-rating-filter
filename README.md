@@ -1,8 +1,6 @@
-# Uber Eats 小插件（ubereats-cutlery）
+# Uber Eats：自动勾餐具、按评分藏店
 
-Chrome extension for Uber Eats: auto-check cutlery, dismiss promo popups, and hide stores by Google rating or a personal block list.
-
-在 Uber Eats 上自动勾选餐具（カトラリー）、关掉优惠弹窗、按谷歌评分隐藏店铺，也可以手动隐藏不喜欢的店。当前版本 1.3.9。
+在 Uber Eats 结账时自动勾选餐具，关掉优惠弹窗，也可以按谷歌评分或手动隐藏店铺。当前版本 1.3.9。
 
 ## 安装
 
